@@ -10,6 +10,7 @@
   lastName:
 
   email:
+}
 
 }
 ## spots {
@@ -78,8 +79,6 @@
 }
 
 ## ReviewImages: []
-
-}
 
 }
 
