@@ -1,0 +1,1 @@
+[Api Routes and Database Schema](https://github.com/MichaelLacey/AirBnb-Api/blob/main/backend/assets/API-docs-AirBnB.md)
