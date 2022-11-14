@@ -7,7 +7,7 @@
 * Users can view the spots and images associated with them.
 * Owners can create a spot or update an existing one. 
 
-*** Reviews
+### Reviews
 * Users can leave reviews for a spot.
 * Users can view reviews for a spot.
 * Users can delete their review for a spot.
